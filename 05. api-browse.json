@@ -1,0 +1,8 @@
+{
+    "api": "Application Programming Interface",
+    "api rule 1": "Double Quotes mandate",
+    "api rule 2": "String must be double-quoted",
+    "api rule 3": "Arrays must be inside square [] brackets",
+    "api rule 4": "Object must be use curly {} brackets",
+    "something": ""
+}
