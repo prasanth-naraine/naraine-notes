@@ -1,0 +1,15 @@
+Most used commands
+-------------------
+1. git init -> make the folder git accessible folder
+2. git add . -> 
+3. git commit -m "message is mandate & descriptive with time stamps"
+4. git remote add origin git-url [git@github.com:git-user/repo.git] -> to newly add git remote url
+5. git remote set-url origin git-url -> update the existing url
+6. git remote -v -> test the remote repo connected
+7. git log -> check commit history | --oneline flag show the history in oneliner
+8. git status -> 
+9. 
+
+Tips
+------
+1. No, it is not strictly mandatory right away because GitHub automatically redirects the old URL, though updating it is recommended.
