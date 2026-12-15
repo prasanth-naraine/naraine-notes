@@ -74,12 +74,6 @@ Load Balancer - Sits in front of multiple server act as a distributor - Avoid ov
 
 DDoS - Distributed Denial of Service - hitting a server from multiple fake source, making it unavailable to the real users
 
-VPN workflow
-Our device connected to a VPN client -> VPN client creates an established tunnel to VPN server before data leaving the device -> ISP Internet Service Provider [Modem or router connected] ISP knows something is going through but don't know what exactly it is -> VPN server, From there its request the internet -> same way back to the device with response
-Privacy, Security 
-VPN connection doesn't make you anonymous or invisible online. Its like package parcel, nobody knows what inside - but can see something is carried away  
-Proton VPN is safe 
-
 5 Firewall Rules
 - Deny all by default, only allow what is needed
 - Log everything you block 
@@ -157,50 +151,4 @@ unzip a file - unzip something.zip
 unzip all files ending .zip - unzip '*.zip' 
 unzip all files ending .zip with overrides copies - unzip -o '*.zip'
 
-Proton VPN
-wget https://repo.protonvpn.com/debian/dists/stable/main/binary-all/protonvpn-stable-release_1.0.10_all.deb
-sudo dpkg -i ./protonvpn-stable-release_1.0.10_all.deb && sudo apt update
-sudo apt install proton-vpn-gnome-desktop
-sudo apt update & upgrade -y
 
-------------------------------------
-Python
-------
-
-
-------------------------------------
-Javascript
-----------
-
-
-
-------------------------------------
-Css
----
-
-
-------------------------------------
-Typescript
-----------
-
-
-------------------------------------
-API
----
-
-------------------------------------
-Indian Laws
-------------
-
-
-
-------------------------------------
-MBBS 
-------
-
-
-
-
-------------------------------------
-Chartered Accountant
----------------------

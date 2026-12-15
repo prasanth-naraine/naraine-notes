@@ -1,2 +1,0 @@
--- SQL master class 9hrs
--- https://www.youtube.com/watch?v=JtaOmwnR6AM
