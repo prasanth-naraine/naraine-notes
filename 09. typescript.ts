@@ -1,6 +1,12 @@
 // typescript is a superset of js | JS present inside TS
 // microsoft developed & open-source
 
+// Js after a therapy - sorted its life out is TS
+// Types added to Js
+// Any valid js code is already a valid TS code
+
+// TypeScript (TS) transpiles all code to JavaScript (JS) so it can run in browsers and Node.js.
+
 // 2012 released - ts
 
 // ts vs js 

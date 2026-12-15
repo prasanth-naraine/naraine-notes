@@ -1,8 +1,38 @@
+Java
+James Gosling - 1995
+Not flashy but working in banks, airlines
+Write once, run everywhere - All OS, Hardware to run with same code by JVM Java Virtual Machine
+Oak to Java name change
+
+C - strict Grandfather - you have to talk to the hardware
+
+Cpp - C + 1 value added
+
+C# - Microsoft answer to Java - COOL - CLike Object Oriented Language - Unity mobile Apps
+
+Rust - New age of C, C++ - You are fighting with compiler - if the code is passed that is bullet proof code
+
+Go - Google 2009 build - Fast to run, build & simple to understand - Docker Kubernetes
+
+PHP - backend server - 1994 - personal home page - 70% website build on php
+
+HTML CSS - not programming Language - html 1991 tim berners lee who also invented WWW - 
+
+Vibe Coding - Prompt & get the result
+
+
 44 mins Course in system design
 ---------------------------------
 - https://www.youtube.com/watch?v=AhPWujejHCs
+
+26mins core concepts in system designs
+https://www.youtube.com/watch?v=lkIFF4maKMU
 
 
 AI course in 120mins
 --------------------
 - https://www.youtube.com/watch?v=2itM7IdThvA
+
+
+Breach AI
+https://www.youtube.com/watch?v=7xACUZcyYtU

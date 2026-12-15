@@ -1,3 +1,10 @@
+Python is fast to write & slow to run
+Cpp is a F1 race car & python is a normal Car
+
+Py is the language of AI
+
+Monty Python 
+
 # data engineering 
 # https://www.youtube.com/watch?v=lwNLAFzleQM - 12hrs
 
@@ -25,3 +32,5 @@ Linear Search
 Merge Sort
 Quick Sort 
 Selection Sort
+
+# 01. + 0.2 = 0.30000000000000004

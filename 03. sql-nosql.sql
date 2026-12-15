@@ -6,3 +6,6 @@
 
 -- MongoDB
 -- https://www.youtube.com/watch?v=oY-0v7w-Ac8
+
+Download & install postgresql
+https://www.youtube.com/watch?v=cD32EHVWRXY
