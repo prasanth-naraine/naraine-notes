@@ -20,6 +20,20 @@ HTML CSS - not programming Language - html 1991 tim berners lee who also invente
 
 Vibe Coding - Prompt & get the result
 
+.com Bubble
+------------
+1995 - 2000 | 78% Nasdaq went down
+Using this infrastructure investments - after 2 decades now they are harvesting money
+
+AI Bubble
+-----------
+2022-2026 | 600$ Billion Question 
+Now 
+Data Center & GPU will make money after 10 years
+
+Redis
+-----
+https://www.youtube.com/watch?v=z_NbVtbgBJw
 
 44 mins Course in system design
 ---------------------------------

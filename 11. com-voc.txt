@@ -1,94 +1,1515 @@
+Parts of Speech
+----------------
+1. Noun
+   - Definition: Names a person, place, thing, profession, or idea.
+   - Examples: teacher, Chennai, laptop, freedom
+
+2. Pronoun
+   - Definition: Substitutes for a main noun or noun phrase.
+   - Examples: he, she, it, they, mine
+
+3. Verb (and Gerunds)
+   - Definition: Shows action or a state of being.
+   - Examples: run, write, is, became
+   - Gerund: Verb + "-ing" that acts as a Noun.
+     Example: Swimming is good exercise.
+
+4. Adjective
+   - Definition: Describes or modifies a noun or pronoun.
+   - Examples: quick, tall, happy (e.g., She is happy.)
+
+5. Adverb
+   - Definition: Describes or modifies a verb, adjective, or another adverb.
+   - Examples: quickly, very, yesterday
+
+6. Preposition
+   - Definition: Shows direction, location, time, or relationship before a noun/pronoun.
+   - Examples: in, on, at, under, between
+
+Prepositions (At / On / In) - Use "at" for specific times ("at 7:30 PM") and specific
+locations ("at the restaurant"). Use "on" for days/dates ("on Sunday") and surfaces ("on the chair").
+Use "in" for months/cities/countries ("in August", "in London", "in Germany").
+Silent "B" Rule - In words ending with "mb", the "b" is usually silent: Plumber [plum-er],
+Climb [clime], Dumb [dum], Comb [coam].
+Left vs. Forgot - Use "left" when the specific location is mentioned ("I left my phone in
+my room"). Use "forgot" when the location is unknown ("I forgot where I kept my phone").
+Lineage Query - Asking someone about their birth order among siblings. Formal phrasing:
+"What is your position in the line of succession as a lineal descendant?" Informal/Funny: "What's your
+sibling status?"
+
+7. Conjunction
+   - Definition: Connects words, phrases, or clauses within a sentence.
+   - Examples: and, or, but, because
+
+8. Transitions (Conjunctive Adverbs)
+   - Definition: Connects sentences or thoughts across a paragraph.
+   - Examples: However [contrasting], Therefore [cause-effect], Meanwhile [time]
+
+9. Interjection
+   - Definition: Expresses sudden emotion or exclamation.
+   - Examples: Wow!, Ouch!, Hey!
+
+Figure Of Speech
+----------------
+1. Simile
+   - Tamil Equivalent: உவமை அணி (Uvamai Ani)
+   - Definition: An indirect comparison between two different things using the words "like" or "as".
+   - Example: She swims like a fish.
+
+2. Metaphor
+   - Tamil Equivalent: உருவக அணி (Uruvagam)
+   - Definition: A direct, straight-to-the-point comparison stating that one thing is another (without using "like" or "as").
+   - Example: This classroom is a fish market.
+
+3. Analogy
+   - Tamil Equivalent: ஒப்புமை (Oppumai)
+   - Definition: A deeper comparison between two things to explain, clarify, or show how they work similarly. (Note: "Run like a horse" is a simile; an analogy explains a logical relationship).
+   - Example: Finding a good friend is like finding a needle in a haystack—it takes time and patience.
+
+4. Irony
+   - Tamil Equivalent: வஞ்சப்புகழ்ச்சி அணி (Vanjappugazhchi Ani) / முரண் (Muran)
+   - Definition: A contrast between expectation and reality, or between what is said and what is actually meant.
+   - Example: After having the worst day, telling peers, "Wow, what a great day of my life."
+
+5. Sarcasm
+   - Tamil Equivalent: கிண்டல் / கேலி (Kindal / Keli)
+   - Definition: A sharp, mocking, or humorous form of verbal irony used to tease, criticize, or convey contempt.
+   - Example: When someone drops a stack of plates and you say, "Nice job, smooth moves!"
+
 ----------------------------------------------------------------------------------------------------------
 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 ----------------------------------------------------------------------------------------------------------
 
 Letter - A
 -----------
-1. Abode - Place where you live - 6 abodes of Lord Murugar
-2. Apparent - Apparently - Clearly to see or understand
+- Apparent - Apparently - Clearly to see or understand
+- Allure Aluring - Charming + Seducive - Quality of being attractive.
+- Amina - Court Officials who handle sealing properties by court order. The Corrupted Politician's house has been sealed by amina officers. Mostly Civil cases.
+- Arena - Arrangam or Theatre
+- Acne - Pimples.
+- Accolades - Awards, Recognitions, Praises.
+- Apathy - lack of interest or carelessness. Apathy can't solve problems.
+- Awful - Terrible.
+- Amputate or Amputation - Cut it off. Removal of limbs due to a fatal accident or disease.
+- Audacity - [hoda city] - Daring guts. Behaving that shocks you. He has the audacity to
+  speak the matter to the principal.
+- Amalgamation - Merging of two or more things to form one united. Amalgamation is the reason for the company to go bankrupt.
+- Assume - Guessing without evidence + no confidence.
+- Apolitical - Not interested in politics.
+- Abode - Place where you live | 6 abodes of lord murugar
+- Abort - Ceasing or stopping a process
+- append - adding something to the end
+- prepend - adding something to the start
+- Anonymous - Unknown or completely hidden.
+- Alibi - [ala bhai] - A statement by someone that says you were in a different place at the
+  time of crime happened. So, you are not part of the crime.
+- Assiduous Assiduously - ah si do us - Toiled or hard efforts or Endeavour [trying or
+  efforts]
+- Allocated - Allotted based on something
+- Allegation - impeach or kutra-satu or impeachment or complaint raised against you
+- Adapt - Adjusting
+- Adept - skillful
+- Adopt - Accepting
+- Abscond - vanishing from normal life without informing the officials.
+- Absurd - Ridiculous - Absurdity - [up sed] - no logical or practical
+- Alleviate - Reducing/Reduce - The medicine can alleviate the pain.
+- Asylum - Mental Illness is an old meaning | New meaning is Refugee Camp
+- Persecution - Harassment pro max to a group or ethnic people
+- Ally - Allies - Alliance - Partner or Peer or colleagues - People who work with you - subordinates.
+- Ambidextrous - Excellent in Using Both hands - Gandhi, Sachin.
+- Ambi-sinister - Clumsy with Both Hands
+- Amenities - Facilities or Accommodation included
+- Accommodate - Willing to help others
+- Auxiliary - Supporting or helping
+- Adhere - Adhering - [At here] - Abide - Adopt to follow
+- Affidavit - written statement not verbal
+- Affirmation - Positive words said by yourself to motivate yourself. All is well.
+- Affirmative - Yes
+- Agenda - Ah jenda - Topic / heading of the section
+- Aid - Aide - Help - Helper
+- Aisle - ile - Passage between seats in the train or church.
+- Aphorism - Pazhamozhi - Adages - Sayings
+- Adequate - required - mandate
+- Adversity - Adversities - Miseries - Worries
+- Anxiety - Kavalai
+- Advocacy - Vakalathu | Act of speaking up for someone to prove something
+- Advocate - Lawyer is a Degree Holder + BAR Council Exam Cleared
+- petitioner - One who files a complaint in the Police station with proof
+- Defendant - Case against them - They have to fight to prove their innocence
+- Anarchy - Arrajagam - Absence of effective authority - scarecrow in batman
+- Attic - Top of the building with triangle shaped ceiling instead of flat.
+- Aesthetics - Study of beauty | How it looks
+- Abundance - plenty
+- Acknowledgment - Acknowledge - Official Response
+- Accountability - Responsibility
+- Apocryphal - [apo cripple] - statement of questioning authenticity. most of my friends stories are apocryphal
+- Ameliorate - Enhancement - Amelioration
+- Ample - podhumana alavu - enough of something
+- Anecdotes - Small Memorable story
+- Anticipation - Expectation in a professional way
+- Articulating - Expressing
+- Artifacts - Old historical things which are found & researched by the Archaeological department of a country.
+- Assertive - Stand on what you said - Showing confidence
+- Agony - Pain
+- Attire - Costume, dress code
+- Avalanche - Downwards - Sudden increase in number
+- Ambivert - Combination of introvert & extrovert. I am an ambivert
+- Abandoned - ah-ban-dend - Kai vida patta - not in use - abandoned house
+- Acquaintance - Known Person but not close
+- Attrition Rate - Departure of employees from the company.
+- Anomaly - Something which is different from normal. Gravitational Anomaly | Anomaly scan for pregnant women
+- Autophile - A person who loves themselves more than others.
+- Alias - [hay le us] - otherwise called
+- Anagram - Word is rearranged to form another word. Act = Cat
+- Antigram - An anagram which gives opposite meaning. Funeral = Real Fun
+- Arch Nemeses - Parama Virodhi
+- Arbitrary - Ar-bit-rary - Something is chosen without any reasons. Arbitrary Value is one that is not fixed but chosen randomly without any reasons.
+- Absolve - Formally saying someone doesn't have to take responsibilities for something - discharge someone free from guilt | Apologies doesn't absolve you from your blunder action
+- Acquitted - Found Not guilty - This old man acquitted from the rape case.
+- Arsenal - Collection place of all war equipment.
+- Abyss - [a biss] - Padhala Kuzhi or deep hole in middle of the ocean
+- Antiquated - Primitive / pazhamai vaindha
+- Ambiguous - Ambiguity - Having more than one possible meaning or answer or interpretation. The fisherman went to the bank.
+- Amateur - Unprofessional or childish
+- Anguish - severe mental or physical sufferings. I am in the state of mental anguish
+- Affiliated - Paired or teamed up | Affiliated Marketing
+- Amicable - Made or done in a friendly way, without arguments
+- Aversion - strong hate or dislike
+- Advice / Advise - Advice - noun | Advise - verb | I need some advice - I advised her to study hard
+- Amid - In the middle of something
+- Akin - Equal to
+- Attested - Officially Verified Certified
+- Allegedly - [ah lead jet lee] - Something is said to be true or happened but no proof
+- Accuracy - Distance between the hit & center | Title gainer
+- Precision - How close all hit are located | Stay Forever There
+- Animal Husbandry - Domestic Farm works
+- Anthropologist - Anthropic - Social Scientist study about humans - anthropos in greek means human
+- Audience - Group of listeners
 
-Letter - B
------------
-1. Bias - Supporting a side, not neutral
+LETTER B
+--------
+- Biased / Bias - Supporting one side unfairly, instead of standing neutral.
+- Barbarian - Kattu mirandi.
+- Ballistic - Air borne weapons or missiles.
+- Bedrock - Strong foundation.
+- Bonafide - Unmai Ulla or Yours Faithfully.
+- Brief - Short - Brevity
+- Brag - Thar-perumai - self praising - Flexing ourself to others
+- Berate / Berating - Abusive scolding.
+- Benzoin - Samb-rani.
+- Blindfolded - Kanmoodi Thanama.
+- Baby Showering Ceremony - Valaikappu.
+- Betrothal - Engagement or Nichiya-thartham.
+- Brimming - Overflowing - Brimming knowledge is always scattered knowledge, so have certain
+  non-trivial things in mind.
+- Bulletin - An official release to the public & press talk about public matters - can be
+  medical, disaster.
+- Blue Collar - Physical jobs.
+- Banquet Hall - [bang-quit] - Grand fest hall.
+- Bandwidth - Capacity to enter or handle. | Pipe Diameter
+- Bolster - Support - Bolster Pillow.
+- Bottleneck - Situation that stops process.
+- Bogus - Not genuine - Bogus logic.
+- Brunette - Women with brown hair.
+- Blonde - Women with yellowish hair - Redhead - Men or women with red color hair.
+- Black hair - Men or women with black hair.
+- Blond - Men or general with yellowish hair.
+- Brunet - Men with brown hair.
+- Breadwinner - Primary earner of the house or family.
+- Butcher - [bah cher] - Person who cuts & sells meat officially. Slaughter is the killing of
+  animals, first step.
+- Bury - Digging the ground & placing someone under the ground dead or alive.
+- Bunk Bed - Used in army, top middle bottom or 3 layers bed to accommodate many people in
+  stipulated place to rest.
+- Bossy - Showing attitude, thinks like a boss.
+- Burping - Belching - Yeppam, people used to burp a lot after a heavy meal.
+- Butler - Royal servant who is so loyal - Alfred to Bruce Wayne.
+- Biannual - Happens twice a year - every 6 months once.
+- Biennial - Happening once in every two years.
+- Buzzword - A buzzword is a word or phrase that becomes popular for a time, often used to
+  impress others but may lack real meaning.
+- Ballroom - A large room for people to dance. Kiss movie dance class.
+- Bifurcated / Bifurcation - Divide into two parts.
+- Barter System
+  - Pandam Matrum Murai | No money involved era
 
-Letter - C
------------
+LETTER C
+--------
+- Charisma - Attractive as a leader like MGR, Fidel Castro. Charismatic people are good at
+  attracting an audience through their speech. To be a CEO of a company, one should have enormous
+  charisma.
+- Courage
+  - Thaireeyam
+- Comrade - Peer in a communist way.
+- Compelling - Very powerful or interesting - Fascinating - Compelling story.
+- Caveat - Warning to consider something - First level Meraturadhu.
+- Cocky - Ulla Uthar [aka] confidence with insecurity.
+- Catapult - Stone throwing machine.
+- Cornerstone - Critical resources.
+- Carnivore - Lions - only meat eaters.
+- Cognitive - Logical thinking & memory storage.
+- Curated - Carefully chosen & organized.
+- Cue - Signal or indication.
+- Craving - [krave wing] - Strong desire.
+- Criteria - Conditions.
+- Crisis - Disaster.
+- Consolidated - combing all | where segregation means consolidation in proper order
+- Consequences - Aftermath - Result of a decision or action.
+- Confront - Face it up.
+- Compatibility - Fitting to situation or devices.
+- Compassion - Karunai.
+- Cliche - French word - Aracha Maavu.
+- Chassis [chah see]
+  - Car metal frame
+- Cache
+  - ka-shay
+- Certainty - Expecting & happening the same thing. | Uncertainty is opposite
+- Carnival - Festival or thiruvizha.
+- Carnage - Padu kolai.
+- Cannibal or Cannibalism - Humans eating human.
+- Chimney - Fire pathway inside the home, mostly seen in hilly areas.
+- Concept - General ideas or notion - Conceptual is an adjective.
+- Colloquial - Local ah soldradhu, informal slang.
+- Chauffeur - [show fer] - Professional drivers in professional attire.
+- Chauvinism or Chauvinist - A male or female sex thinks its opposite sex is inferior or
+  lower standard than them. Male chauvinists are more where female chauvinists are increasing.
+- Casting - Pouring melted hot iron into a mould to get a desired shape. The teacher casts
+  their knowledge into the children's brain by teaching in an interactive way.
+- Contemplating or Contemplate - Thinking about something mentally & physically in a rest
+  state.
+- Camphor - Karr-puram.
+- Contempt of court - Court disrespectful moment with code of conduct.
+- Cremation Ground - Graveyard or sudukaadhu, burial.
+- Cradle - [gray del] - Thootil for babies.
+- Crib Bed - Small cage bed for babies.
+- Cripple - Physically handicapped.
+- Cutting Edge - Latest technology.
+- Conspiracy - Sadhee or trap work planned. An employee should not conspire against his
+  working company.
+- Condolences - Death sympathy - Aazundha Erangal - I know how you feel.
+- Celestial - Natural objects related to sky or heaven - sun, moon, galaxy, stars.
+- interstellar
+  - stellar means stars | interstellar means between stars
+- Cobbler - A person who stitches shoes & leather items.
+- Claws - Animals hunting nails.
+- Coffee Badging - An employee comes to office to see colleagues & take coffee break & leave
+  office to work remotely.
+- Critique - Vimarsanam or commenting on someone - verb or noun.
+- Critics - Verb.
+- Criticizing - Verb - A person who critics someone.
+- Confession - One who admits something - Othukuren-Ayya.
+- Canine - Dog - Canine person means dog person.
+- Conviction - Court orders he made the crime or generally strong belief - உறுதியான
+  நம்பிக்கை.
+- Convicted
+  - Guilt Proven
+- Century / Centenary - Century - 100 years | Centenary - நூற்றாண்டு விழா.
+- Confiscated - Seized with authority or parimudhal seiya patta.
+- Correlation - Connection between two or more things - Links between things. While studying
+  correlated topics to get a bigger picture.
+- Conscience - Manachachii - Con-shens.
+- Consortium - Kootu amaippu - Formal, structured & agreement.
+- Community - samuugam - Group of informal, unstructured & no agreement.
+- Concert - [con set] - Aadalum paadulum vizha.
+- Concession
+  - Discount for something
+- cacophony
+  - Harsh mixture of sounds [kuh-KAH-fuh-nee]
+- Constipation - mala sikkal
+- Cohesive - United - Cohesion.
+- Coherent - [co ke rent] - Understandable - which is clear & easy to follow.
+- Cease - Stop.
+- Cynic - Person who never trusts anyone.
+- Counterpart - Same position or designation to an opposite or other company or country or
+  state. Italian PM meets Indian counterpart.
+- Counter Attack - Response attack.
+- Celsius - Centigrade.
+- Counting on you - Expecting an output from someone under certain rules. [For a formal way -
+  This is a high priority task and its completion is essential for the next steps].
+- Chanting - Chorus or koosham.
+- Cougar women - Middle-aged women seeking younger boys for something.
+- Calligraphy - Beautiful writing.
+- Caricature - Funny drawing. Cature - nature - human | Graphy - fonts.
+- Catastrophic - Havoc max.
+- Cannon - Large mounted gun, ballistic attack.
+- Canon Event - An important event in history.
+- Circle - A group of friends called.
+- Comprehension / Comprehensive - Comprehension is the ability to understand (noun) |
+  Comprehensive describes something that is wide, complete, or thorough (adjective). It’s a comprehensive
+  win | She has no comprehension in current work culture.
+- Clinical Win - skill based win
+- Contradiction
+  - 100% mismatch |
+  Discripency
+  - 10% mismatch | both are called muranpadu
+- Cope with
+  - Deal with | we should cope with the client during the esclation
+- Categorical
+  - Absolute Unconditional Support & No favor in return
+- Cloves
+  - Kirambu |
+  Cardomon
+  - Elakkai |
+  Capsicum
+  - Kudai Milagai
 
-Letter - D
------------
+LETTER D
+--------
+- Dictatorship - Savadikari - I order, you follow.
+- Democracy - Makkal-Aatchi - There is a rule, everyone should follow
+- Discuss - Professionally Explain or talk about something
+- Demonstrate
+  - Professionally Show or present something
+- Deteriorating - Opp of Ameliorate - making it worse.
+- Detrimental - Can create harmful situation - Detrimental idea.
+- Dispute - Fight between two parties or people.
+- Dystopia - Opp to utopia. Place of hell.
+- Decade - 10 years.
+- Devotees - Seedargal.
+- Dune - Manal Kundru - Sand small mountains in deserts.
+- Desserts
+  - IceCream
+- Drug Peddler
+  - Small amount business straight to the customer | Drug Dealer deals wholesale
+- Dialect
+  - Same langauge spoken differently with respect to the regions - Tamil language we have kongu,
+  madurai, nellai, chennai, srilankan dialects
+- Doppelganger
+  - German word - look alike not related to blood relation
+- Destined - Fated.
+- Destituted
+  - Born with financial drought | paraama ezhai
+- Defy - One who doesn't obey something or rules - Defied gravity [puvi-irpuu]
+- Durable - Long-lasting items.
+- Deceived - Lied
+- Defamation - Avadooru Vazhakku.
+- Duly - Proper manner.
+- Downtrodden - Thazthapatta makkal - oppressed people.
+- Disguise - Maaru Veesham.
+- Dignitaries - Respected people on the dais.
+- Dignity - Self-respect or esteem.
+- Depression - Mana-azhutham.
+- Deficit - Insufficient.
+- Discount - Waiver or rebate [Income Tax Jargon].
+- Dawn - Vidiyal.
+- Drought - Dry land - Barren land are not suitable for vegetation - malatu land.
+- Dextrous - Only mentioning good at hands - artists.
+- Depart / Departed - Gone or started off to somewhere | opp to arrival
+- Disgust - Aruveruppu or ugly reaction.
+- Distilled - Filtered.
+- Delved - Deep research or excavation.
+- Distinct - Unique, Thanithuvam.
+- Data / Datum - Data is plural, no "datas" | Datum is singular.
+- Deluge - Saralama or in a flow. | Fluent
+- Dilemma - In a confused state selecting yes or no.
+- Daunting - Slightly frightened.
+- Descriptive - Very clear explanation of a heading - self-explainable.
+- Dynamic - Changing | Opp to static which is constant.
+- Dizzy - 50% fainting urge | Fainted - Mayangi vizhuradhu.
+- Line of descendants - De send hunt - Sangadhigal.
+- Dogma / Dogmatic - Believing in a set of principles without even asking questions or seeing
+  logic.
+- Delighted - Happy | Delighted to be part of this meeting means Happy to be part of this
+  meeting.
+- Diligent - A diligent person works hard on their own. Vidamuyarchi.
+- Delegate - Sharing one’s work with others to do. Managers do to employees.
+- Demise
+  - Death of someone
+- Dentures
+  - False teeth Removable | Tooth singular | Implanted - permanent fixed artifical teeth
 
-Letter - E
------------
-1. Efficacy = Outcomes | Efficiency = How it is achieved | Removing a stain in your shirt is efficacy where doing it in 2 mins is Efficiency
+LETTER E
+--------
+- Ethnic Wear - Their cultural dress code for an office function or meet.
+- Epitome - Example of something.
+- Etiquettes - Advanced Duly.
+- Emphasize - Valiuruthal - Saying something strong or highlighting while speaking.
+- Enlightenment - Knowledge.
+- Entitlement - Rights.
+- Enthusiasm - So curious or curiosity rich.
+- Envy / Jealous - Envy on neighbour's new car [wanting] - Jealous is someone talking to your
+  partner [already having thing to lose].
+- Evitable / Inevitable - Evitable can be ignored - Inevitable opposite - which means cannot
+  be ignored (said by Thanos).
+- Eventually - Finally.
+- Expedite - Boss said to employee to hurry up their task.
+- Ergophile - Person who truly loves his job.
+- Eternal - Forever or immortal.
+- Egoist - Selfish person who insists on their idea.
+- Egotist - Selfish person who talks about themselves.
+- Empathy - I am sorry - Acknowledging or expressing.
+- Euphoria - Sudden state of happiness.
+- Exemption - Excluded case or excluded one.
+- Ear Piercing - Kadhu Kuthu ceremony.
+- Ecstasy - Paravasa nilai.
+- Endurance - Tolerance - sagipu thanmai.
+- Expel or Expelled - Remove from somewhere.
+- Eliminated - Completely destroyed.
+- Extravagance - Spendthrift - Oodari tahanama.
+- Execution - Death sentences | Actual Work Doing
+- Escalate or Escalating - Increased rapidly on a serious note - client doesn't like if the
+  issues are escalated.
+- Equinox - Equal daylight & nighttime in a day.
+- Solstice
+  - Lengthy Day or Night time
+- 6 months once - Equinox & Solstice
+- Evangelist - A person who propagates Christianity to others for conversion.
+- Errorist - Someone who makes mistakes in a repeated period.
+- Emerging
+  - New player with potential & proving everyone their potentials
+- Eloquent
+  - Solvalam | Verbal Skillful | Laravel Eloquent lets you interact with your database using clean
+  PHP objects and models instead of writing long, complex SQL strings
+- et cetera - Latin word | and the rest
+- Elope
+  - Run away secretly to get married
+- Eclipses
+  - kraganam | Solar Eclipses happens at day time where sun gets blocked by moon | Lunar Eclipses
+  happens at night time where Earth shadow falls on the moon
+- Eavesdrop
+  - Ottu kaetukudhal | Sorry to Eavesdrop
+- Endorse
+  - Endorsement - Accepting something
+- Exile
+  - Forefully removed from someplace - Unskilled people are exiled from job race in 2026
+- Eskimos
+  - Artic Region people
+- Ephemeral
+  - [af feh meral] - Very shortly lived - Social media trends are ephemeral not even lasting a
+  month
+- encroachment
+  - Vidhi meeral - gradual or unauthorized intrusion onto someone else's land, property, rights,
+  or space beyond established limits.
+- Efficacy = Outcomes | Efficiency = How it is achieved | Removing a stain in your shirt is efficacy where doing it in 2 mins is Efficiency
 
-Letter - F
------------
+LETTER F
+--------
+- Fable - Kattu kadai - fake story.
+- Federal - Combined Rule | Linked to national Government
+- Figurative
+  - Time is a thief | Migaipaduthi soluvadhu
+- Fugitive
+  - Running away from police or govt
+- Frequent - Very often.
+- Funeral - Elavu or death ceremony.
+- Fallible / Fallacy - Mistakes - Fallacious.
+- Faux - Fo - Fake - Bogus.
+- Foe - Fo - Enemy.
+- Feasible - Possible or possibilities.
+- Fidelity - Viswasam - loyal.
+- Forsee
+  - Predict the future
+- Firm - Company factory - hard not soft.
+- Flabbergasted - Sudden eye shock.
+- Forging - Sword forging.
+- Fragile - Easy to break.
+- Foster - Adopted child - Loki is a foster child to Odinson | Encourage to grow.
+- Fore-see - Predict the future.
+- Famous - Renowned - Famed.
+- Family Deity - Kula Deivam.
+- Freelancer - Not linked to any company - still work for money.
+- Fibster - A person who tells lies.
+- Fact - Verified & truth.
+- Factoid - Not verified & inserted information into someone's brain to believe that's true.
+- Feline - Cat - Cat lovers - Felino-phile.
+- Flaunting - Showing off to provoke others | Flexing Informal
+- Fatigue - Extreme tiredness - Restlessness - so tired.
+- Filthy - Dirty - Filthy word - Vulgar is professional - unparliamentary words | Pejorative
+  or Derogatory - Unparliamentary words.
+- Frugal - Being careful with money, spending as little as possible. He's frugal, always
+  looking for discounts.
+- Flattery - Insincere praise to gain a favor - Thala Vera level nee.
+- Formidable - Inspiring Fear
+- Forbidden
+  - Thadai seiyapatta
+- Fermentation
+  - Pulikka veika patta
+- Fathom
+  - Understandable |
+  Can't Fathom
+  - I am unable to understand
 
-Letter - G
------------
+LETTER G
+--------
+- Gratification - Mana-neraivu.
+- Guilty - Manam-varunduvardhu | Final Accepting the mistakes
+- Generous / Generosity - Perun-thanmai.
+- Grievances - Nirai Kurai.
+- Glossary
+  - List of words with its relevant meaning & explanation
+- Grasp - Holding it tightly.
+- Gasping - Sudden shock with breathing struggle saying a big "O" | Incendies climax
+- Gauge - [gay ich] - Measure - Calibrate.
+- Glutton - Glut ton - Always hungry.
+- Greedy - Avarice - Cunning.
+- Glitch - Small technical issue.
+- Gambit - Strategic risky move to gain advantage.
+- Garlic
+  - Poondu
+- Glass Ceiling - Imaginary stop over you.
+- Gross - Total without deduction.
+- Gruesome - Terrific.
+- Gratitude - Nandri unarvu.
+- Geeks - Someone who is interested in computers.
+- Graffiti - Caricature & calligraphy combined - mostly on walls.
+- Gallop - At its fastest speed
+- groaning - ouch sudden pain movement/li>
+- Glance
+  - Quick scan
+- Gig
+  - work
+- Gathering
+  - teaming up
+- Ghosting
+  - Mostly clients do after a good conversation, they wont text you or talk to you - acting like a
+  ghost
 
-Letter - H
------------
+LETTER H
+--------
+- Hitchhiker - A person who travels for free in other people's vehicles, mostly outskirts.
+- Herbivore - Plant-eating animals.
+- Havoc - Peer-azhivu.
+- Hedonic
+  - More pleasured
+- Hazards - Fatal or deadly.
+- Hoax - Hoks - Gossips - Rumours.
+- Holistic - Completely.
+- Hindrances - Obstacles or hurdles.
+- Hodophile - Travel lovers.
+- Humanity - Humble or humility or panivu.
+- Heir - A legal descendant.
+- Hare - Big-eared rabbits.
+- Herculean task - Impossible task.
+- Hammock - Swinging couch - Beach side sleeping.
+- Jute
+  - Sanal Kayir - Jute is used to build hammocks
+- Hinges - Attaching two things & still moves - Door, laptop hinges.
+- Hones - Straightening the knife - Sharpening is actually sharpening the knife.
+- Heckler - A person who interrupts a performer or public speaking. Barack Obama is a pro in
+  handling hecklers.
+- Homicide
+  - Murder | Suicide - Self Murder
+- Hangry
+  - Hungry + Anger mode
+- Hispanic - Spanish speaking people
+- Hullabaloo [halla bal loo]
+  - people shouting creates a lot of loud noise
+- Homo
+  - Same
+- Phones
+  - Sound - Two To |
+  Graphs
+  - Written - Bear |
+  Nyms
+  - Name - Bat
+- hallucination
+  - Maya Thottram - Imagination in real time
+- Delusion - False Fixed Beliefs - Donkey marriage leads to heavy rainfall
+- Hope
+  - Looking future for good outcomes - expectation - Hope everything goes well
+- beleive
+  - Accepting something as true - I believe in god
+- Trust
+  - Rely on something or someone based on some proven reliability | I trust on my bike for this
+  trip
+- Faith
+  - Immovable Nambikai - Present tense - Faith anchors you in what you believe right now.
 
-Letter - I
------------
-1. Ideal Perfectionism - A belief that Flawless idea or life exists & we can achieve it
+LETTER I
+--------
+- Impotent - Not capable to reproduce - Sterile [malatu-thanmai] - IVF happens because of
+  Impotent -
+  InVitro Fertilization.
+- Itinerary - List of planned items
+- Imminent - Nearly or merely.
+- Inception - Beginning.
+- Immense - Very great or large
+- Inventory - Digital or physical godown with records.
+- Impulsive - Spontaneous action without thinking.
+- Imperative - Commanding or an order with urgency.
+- Indolent
+  - Lazy pro max
+- Indigent
+  - Poorest of the poor
+- Implicit / Explicit - Implicit - Indirect | Obvious - Explicit - Direct.
+- Incognitive - Lack of awareness.
+- Indulge - Eedu paadu - Involvement.
+- Inhibit - What stops you from doing things.
+- Insights - Small depth info to proceed.
+- Interpret - Explain or translate.
+- Intermittent - Happens something not constant.
+- Irrational - Illogical or idiotic.
+- Rational
+  - More sensible & logical
+- Imposter - Mosadi karan | Conman
+- Ineffable - Can't describe in words.
+- Immutable / Mutable - Immutable - Cannot be changed | Mutable - Can be changed.
+- Intervene / Interfere - Intervene - Positive | Interfered - Negative | Use interfere when
+  someone is meddling negatively, as in "Don't interfere in my life. " Use intervene when someone is
+  helping, as in "The teacher intervened to stop the fight. "
+- Incorrigible - Which cannot be corrected.
+- Irascible - Easily gets angry.
+- Incense Sticks - Uudhu pathi.
+- Insist - Said to follow forcefully.
+- Incantation - Spell or Manthiram - Sorcery [saw cer] use of black magic.
+- Ignorance - Ariyamai.
+- Intimacy - Togetherness.
+- Intense - Extreme.
+- Impairment - Kurai padu - Visual impairment.
+- Instinct - Ull unarvu - [Instinged].
+- Intuition or Intuitive - Understanding instinct.
+- Innovate - Creative.
+- Intertwined - Wired together hard to separate.
+- Imprecation - Saabam Eduthal - Spoken curse.
+- Indeed
+  - Confirm or something is true
+- Ingest
+  - In take food, medical drugs by swallowing
+- Digest
+  - Next step, Eaten food gets processed inside stomach - Break down food with inside chemicals
+  [Dil. HCl]
+- Absorption
+  - Next step, after ingest & digest - absorb all nutrition from food to the body
+- Innate
+  - Qualities you born with | She never lost her innate sense of humour
+Ideal Perfectionism - A belief that Flawless idea or life exists & we can achieve it
 
-Letter - J
------------
+LETTER J
+--------
+- Jovial - Very happy.
+- Jinx - Brings bad luck to someone.
+- Jargon - Understood by same group of people.
+- Jackpot
+  - Lucky
+- Journal
+  - Daily Writing |
+  Journalism
+  - Reporting verified information to the public through any legal medium
+- Justify
+  - Neyapaduthuthal
+- Janky
+  - made in very poor quality
+- Jaywalking
+  - Reckess pedestrians crossing road not in zebra crossing
 
-Letter - K
------------
+LETTER K
+--------
+- Kindle - Spark, ignite
+- Knitting - [nitting] - Woolen clothes were knitted old days.
+- Kith and kin - Uttar uravinar.
+- Keen - Very sharply | He is listening very keenly.
+- KT
+  - Knowledge Transfer
+- Kick off
+  - start off something
 
-Letter - L
------------
+LETTER L
+--------
+- Logophile - A person who loves words in a language.
+- Linguaphile - A person who loves language in a broader scale.
+- Lucid Dreaming - Clear dream after you wake up. 50% conscious dream.
+- Lucid - Clear.
+- Lucrative - Successful or fruitful or profitable.
+- Laments - [Le ment] - Polamburadhu | regrets, deep sadness
+- Ranting
+  - Polambudhal | Anger, Frustration, Irritation
+- Legible - Readable.
+- Leisure - Rest or comfort.
+- Leverage - Some advantage or favouring
+- Livid - Furious.
+- Levied
+  - Vidhikka patta | Fines were levied
+- Lunatic - Paithiyakaran.
+- Lapping the water - Dog drinks water with lapping it with their tongue.
+- Latency - Delay time - Amount of time taken to complete a task.
+- Throughput
+  - Amount of Data Transferred within a stipulated time
+- Linch Pin - Thatch-aaani.
+- Lending - Providing money to a person or an organization.
+- Leap - High jump.
+- Lopsided - One side is smaller than the other | Lopsided smile.
+- Loanword
+  - A word from one langauge is used in another language without translating
+- Schadenfreude [shah den froida]
+  - German word - Joy or satisfaction when something happens to an another person
+- Literally Literal
+  - Actually or Actual Meaning
+- Litmus Test
+  - Chemistry, Check whether given solution is acid or basic | Business, decision making critical
+  test
+- Luggage
+  - UK |
+  Baggage
+  - USA
+- Lead
+  - clue | leadership
+- Libido
+  - High sexual Drive
+- Lowkey
+  - Being Quiet & non-expressive
+- Lullaby - Thaalattu paadal
+- Loitering
+  - remaining or hanging around in a public or commercial space without an apparent lawful purpose
 
-Letter - M
------------
+LETTER M
+--------
+- Monarchy - Kingdom based - king rules, people follow.
+- Constitutional Monarchy
+  - Partial King Rule & People Rule
+- Menace - Disaster.
+- Mourning - Expressing sorrow for someone's demise.
+- Mania - Craze for something.
+- Millennium - 1000 years.
+- Meagre - [mee gar] - Very small - meagre salary.
+- Morality - Discipline.
+- Mortality - Death.
+- Mirage
+  - kaanal Neer
+- Malice
+  - Desire to hurt someone - AI is thinking malice to human race
+- Monotonous - Boring & nothing changes.
+- Modern - Non-primitive.
+- Misogynist - Person who hates women.
+- Misandry - Person who hates men.
+- Meta - Beyond.
+- Morphosis - Transform.
+- Mischief - Kurumbu.
+- Meticulously - Listening sharply.
+- Mediocre - Average skilled person.
+- Manipulate - Control over things.
+- Mesmerized - Admired.
+- Modesty - Than-adakam.
+- Misconception / Misperception - Wrongly understood.
+- Miser - A rich guy with huge money & denies to spend.
+- Melophile - Loves music.
+- Muddle - Chaos or confusion.
+- Mole - Macham.
+- Mustache - Meeesai.
+- Beard - Daadhii
+- Machiavellianism - [mac ki vala nism] - Create the need & fill it like a government.
+- Mortarboard - Black cap used during convocation.
+- Maneuver - A movement that needs skills.
+- MoonGlade - Moon reflection above water in a romantic way.
+- Magnitude / Vector - Size or length 5kgs, 30C, 5kms/hr - Direction is where it is headed;
+  Vector has both magnitude & direction.
+- Cardinal Directions - NEWS, NE, NW, SE, SW, Sky, Ground - 10 Cardinal Directions
+- Mammals - Paal ootuii.
+- Moonlighting - Working at two or more at the same time.
+- Meddle / Meddling - Interference in something which is not their concern & ownership
+- Manifest - Shown clearly.
+- Manifesto - Arikai or vaakku urudhii mostly during elections
+- Muzzle - Animal mouth guard.
+- Muffin Top - Excess fat near your belly (aka) Love handles.
+- May vs Might
+  - May is more likely to happen - Might is less chance
+- Must
+  - 100% wanted to happen
+- Massacre
+  - killing of large numbers of people or animals
+- Mortgage
+  - [Mo gage] - Adaimaanam
+- Mnemonics
+  - Remembering technique - BEST B for belgium E for england S spain T Turkey
 
-Letter - N
------------
-1. Nudge -  pushing gentle push with your elbow or gentle reminder to do something without forcing
+LETTER N
+--------
+- Novelty - Trying new things | More Innovative
+- Notorious - Can't predict its calmness.
+- Nurture - Growth.
+- Novice - Complete Beginner.
+- Nonchalant - Excitement-less person.
+- Negligence - Alatchiyam - failure to take proper care over something. | Negligence of duty
+- Narcissist - Mental disorder which tries to suppress others with emotional blackmail.
+- Nectar - Amirtham or sacred drink.
+- Nimble - Moves quick & very agile.
+- Nutshell - In a single sentence or few words - Subtle.
+- Niece / Nephew / Niblings - Daughter/son of your sister or brother | Niblings - Combination
+  of niece & nephew.
+- Piblings - Aunt or uncle.
+- Siblings - Brothers or Sisters
+- Niche - [ne shay] - Specialization in something.
+- Noddy - Foolish person - Lame.
+- Nostalgic - Bring back memories.
+- Nascent [Na sent] - Just beginning to develop. Nascent industry to the market.
+- Nuances - Nuut-pangal - I learned to appreciate the nuances of light and shadow in a
+  painting.
+- Numb - Not able to feel or move physically. My fingers were numb with cold.
+- Notable - Outstanding
+- Nitpicking
+  - Finding mistakes on useless things
+Nudge -  pushing gentle push with your elbow or gentle reminder to do something without forcing
 
-Letter - O
------------
+LETTER O
+--------
+- Objective - Objectives are unbiased which are fixed & verified truth.
+- Outskirts - Outer part of the city or town.
+- Occasionally - Very rare.
+- Omnipresent - Present everywhere.
+- Omniscient - Knows everything.
+- Omnipotent - Unlimited power.
+- Omnivore - Herbivore + Carnivore = Humans.
+- Omni - means All
+- Obligation - Requesting help or duties.
+- Obsession - Thinking about it all day - Obsessed.
+- Overhaul - Revamp or full change
+- Optimistic - Thinking positive
+- Pessimistic
+  - Thinking Negative
+- realistic
+  - Optimist + Pessimist
+- Overwhelming - Over-pressured or heavy work burden.
+- Owe - [ooh] - Kadan patullen - I owe you 5000rs.
+- Odour - Strong unpleasant smell.
+- Stinking
+  - Bad smell
+- Fragrance
+  - Good smelling
+- Opulent - Luxurious or very costly.
+- Overmorrow - Day after tomorrow.
+- Odyssey - A long life journey.
+- Oriental - Eastern.
+- Obsolete - Completely discontinued, never use it.
+- Deprecated - Going to be discontinued, recommended not to use.
+- Open vs Close ended
+  - Questions - open are more explainable - where closed are yes or no
+- Oxford Comma
+  - Comma placed before the coordinating conjunction (such as "and" or "or")
 
-Letter - P
------------
+LETTER P
+--------
+- Peel / Peeling - Urikuradhu.
+- Presume - Guessing with little evidence or proof + confidence.
+- Psychiatrist - [psy chia trist] - Doctors for mental wellness
+- Peanut Flour
+  - Kadalai Maavu
+- PRD
+  - Product Requirement Document
+- Primary
+  - 1st |
+  Secondary
+  2nd |
+  tertiary [Ter shiary]
+  3rd | Quaternary [Qua ter nary] 4th
+- Nausea
+  - Feeling comes before vomitting
+- Puke Puked
+  - Vomited
+- Plumber
+  - [Plummer] - Someone who deals with water pipes & its passages for home
+- Paparazzi - Freelancing photographer taking celebrity images
+- Parody
+  - Copying the original & mocking in a light note
+- Puckering
+  - Lips before kiss action - action is called as puckering your lips
+- Pangea
+  - Super continent few million years ago
+- Paradox
+  - This sentence is false - Situation which contradicts itself
+- Provident
+  - Making careful preparations for the future
+- Preparedness
+  - Always prepared for something | The defense force is always preparedness mindset to attack
+- Opponent
+  - Opposite or against your Side |
+  Proponent
+  - Supporting your side
+- Paraphrasing
+  - someone's idea into your own words + maintaining actual core meaning
+- Rephrasing
+  - Saying your own words slightly different to sound clear
+- predicament
+  - Difficult situation + cant make any action situation | Ikkatana nilai
+- Procrastination - Mentality of having post-pounding responsibilities.
+- Pseudonyms / Pseudonymous - Special name or disguise - Spiderman - Ironman - Captain
+  America - Satoshi Nakamoto.
+- Phile - Love for something.
+- Phobia - Fear for something.
+- Pioneer - Mun-noodi, a visionary man.
+- Phonetic Alphabets
+  - Military Dictionary [agaradhee] for A-Z | Alpha Bravo India | India uses NATO alphabets |
+  North Atlantic
+  Treaty organization
+- Podium - Wooden box attached with mic on the stage.
+- Persuade / Persuading - Sammadika vekuradhu | Persuader - A person who persuades others.
+- Perks - Benefits.
+- Proficient - Skillful or competency.
+- Provoke - Tempting or thoondi vitradhu.
+- Proximity - Closeness or near.
+- Propagate - Spread over - Propagate the idea.
+- Propaganda - Negative word, where agenda is a positive word. | List of things to discuss or
+  inform in a meeting
+- Profound - Very large or deep.
+- Prevailing - Currently happening.
+- Persisting - Still happening.
+- Prattle - Speaks about non-important things for a long time.
+- Paragon - Model of excellence - APJ is a paragon of inspiration.
+- Pathetic - Ugly & Not pleasant
+- Perpetuate - Hurry up the flow | Boss can say not the employee
+- Perseverance / Resolute - Continuous determination | Resolute - Determined or perseverance
+  pro max.
+- Paralysed - paralysis [pakka vaadham] - Body part unable to work.
+- Philanthropist - Rich guy helping poor by money - Tony Stark.
+- Pledge - Urudhi mozhi.
+- Perplexed - Confused.
+- Pinnacle - Peak.
+- Panic - Scared.
+- Progressive - Improvement focused.
+- Paranoid - Defense mode 24/7 - Thinks like someone will attack or harm you anytime.
+- Purge - Permanent or hard delete
+- Archive
+  - Soft Delete
+- Petrichor - Man-vasanai.
+- Puddle - Kuttai - Lagoon.
+- Pedophile - Child lover sexually - Most government follow strict law to arrest pedos.
+- POCSO - IPC for safeguarding children below 17 | Prevention Of Children from Sexual
+  Offenses.
+- Potluck Lunch - Everyone brings one dish & shares with others.
+- Go Dutch
+  - Pay for what you eat but its a team gathering
+- Pacify - Calm down it.
+- Pacifier
+  - Tools like artificial Nipples to new born to make it sleep or calm down
+- Puberty - Manjal neerattu vizha - Menstrual cycle start point
+- menopause
+  - menstrual cycle stopping point
+- Prodigy - A young boy or girl with exceptional abilities or skills.
+- Paradigms - [para dime] - Diagrammatic representation of workflow.
+- Palpitations - Padapadappu.
+- Pendant / Locket - Pendant is a Chain dollar - Locket is a pendant we can keep images
+  inside.
+- Punitive - Intended to punish someone.
+- Percentage - Out of 100 - unit is %.
+- Percentile - How many people are below your score - No unit - No such thing as 100
+  percentile.
+- Pursuit / Pursuing - Chasing or trying to get something - Action of pursuing - Pursuit of
+  happiness means happiness chasing | Pursuing - Seeking to gain something.
+- Patronage - Anusarchi poradhu.
+- Pilgrims - Temple Visiting Travellers
+- Proactive - Thinking ahead & taking steps.
+- Reactive - Thinking after something happened
+- Panting - Tongue out to cool down their temperature - Dogs.
+- Pocket Friendly - Affordable or economical.
+- Prose - Story - urainadai
+- Poetry
+  - Kavithai - Song
+- Poacher - Illegal Hunters
+- Pivot - Use pivot when something moves on central point (hinges movements)
+- Rotate
+  - Use
+  rotate when something moves around the axis or central point - Wheel
+- Parlance - Peechu vaaku | In common parlance.
+- Pragmatic Person - Someone dealing with problems and situations in a practical and sensible
+  way.
+- Panel - A group of experts called.
+- Prone - Likely to | Accident prone zone means accident-like-to-happen zone.
+- Polarized - Divide or filtering | Polarized glasses divide & filter sunlight.
+- procurement
+  - Purchasing Items strategically not to break current operation. | If you plan to hire 50 people
+  next quarter, checking stocks for the joiners or else purchase it accordingly.
+- Lead
+  prospect
+  Client
+- Prenup
+  - Prenuptial Agreement - before marriage listing all money & assets owned by the bride & the
+  groom to record the worth officially starting a marriage - Helps during the time of divorce
+- Polygamy
+  - Multiply Partner at the same time
+- promiscuity
+  - Many partners not the same time but one after the other | More honest than polygamy
+- Penance
+  - Thavam
+- fasting
+  - Viradham |
+  Starving
+  - patni |
+  Feasting
+  - Virundhu | Famine - Panjam
+- parallelly
+  - in a parallel manner
 1. Paradoxical - Less is more - Contradicting itself
 2. Pondering - Thinking, Considering
 
-Letter - Q
------------
 
-Letter - R
------------
+LETTER Q
+--------
+- 1 Quintal - 100 kgs.
+- Qualitative - Characters that can't be measured in numbers. Hair color, skin tone.
+- Quantitative - Characters that can be measured in numbers or counted.
+- Quantitative Types - Discrete & continuous - Continuous: Series, can have decimal value
+  (temperature, time, weight). Discrete: Noticeable gaps - fixed value like whole numbers - no decimal
+  (no. of employees, no. of laptops).
+- Quantification - Act of measuring something.
+- Quarrel - Heated verbal fight or arguments | No physical involved
+- Quill - Bird feather - Used to write books in ancient times.
+- Quest - A long search for something.
+- quotient
+  - Alavu Koool | Result | Measuring Numbers
+- 12/10 =>
+  - 2 reminder - 12 dividend - 10 Divisor
+- Divide
+  - Left to right
+- Multiply
+  - Right to left
+- IQ
+  - Intelligent Quotient - Memory
+- EQ
+  - Emotional Quotient - Character
+- AQ
+  - Adversity Quotient - Downtime Mindset
+- SQ
+  - Social Quotient - Charisma
+- Quality
+  - How it feel
+- Quantity
+  - Countable
+- Quicksand
+  - Pudhai manal
+- questionnaire
+  - Question List - Official Survey
+- Quiet
+  - The library is very quiet |
+  Quite
+  - I am quite sure about that
+
+LETTER R
+--------
+- Realtor - Real estate agent in professional way.
+- Rudimentary - Basic or fundamental.
+- Rapid - Very quick - Rapid mode - Rapid + Go => Rapido.
+- Robust - Very strong.
+- Renowned - Very famous or well known.
+- Reckless - Irresponsible.
+- Ripe
+  - Ripen | Pazhuttha
+- Renaissance
+  - Puthunarchi - Rebirth in the interest of something
+- Ragged - Torn & not in good condition - Ragged clothes - [Rag geared]
+- Resonate - Echo or strongly match something.
+- Rookie - Person with less experience, junior in the group.
+- Realm - Kingdom - Samrajyam.
+- Relish - Taste it - Relish success.
+- Rally - [ra ley] - Gathering for something - Peeraani.
+- Roar - Karjanai.
+- Requisition - Formally requesting a service to initiate a business with a company or
+  client.
+- Revenant - [rava nant] - Revenge taking person.
+- Reticent - [reddy scent] - Not wanting to tell people about things
+- Reserved Person - Cautious all the time & silent.
+- Ransom - Meetpu thokai.
+- Reimbursement - Getting money back from company which I spent on for company need.
+- Regressive - Opp to progressive.
+- Regret
+  - Felling sorry
+- Ruthless - Showing no mercy.
+- Retiring Room - Resting room in railways.
+- Retention / Retaining - Backing up.
+- Resuscitation - Rebirth or renewal.
+- Residual - Balance or remaining.
+- Rely - Depends upon or trust.
+- Rejoice - Celebrate.
+- rejuvenate
+  - Making something fresh or young
+- Refugee - Agathey.
+- Recurrent - Happening again & again - RD.
+- Regime - Government or authorities.
+- Raconteur - Excellent in telling stories
+- favourites Raconteurs
+  - Rajnikanth, Trevos Noah, Palki Sharma, Bava Chelladurai, Ravi Sasthri, Danny Morrison
+- Rogue - Dishonest or undisciplined.
+- Retreat - Withdrawal.
+- revive
+  - Getting back to alive state
+- Redundant | Redundancy - Backup Plan if the primary path fails | Exceeding unnecessary.
+- Retrieving - Meetu edukaradhu | rescuing something
+- Red Flag - A warning of danger or caution.
+- Reckon - To think, believe, or estimate something. I reckon it's going to be a busy day.
+- Relic - A surviving memorial of something past.
+- Reluctance / Aversion - Reluctance means you're holding back, whereas aversion means you're
+  pushing away.
+- Hostile
+  - very strong hate feelings towards something or someone
+- Resilience - The capacity to recover from miseries - Meellum-thanmai.
+- Rhetorical - A person who knows the art of motivating, inspiring and persuading others
+  through their speeches. Shashi Tharoor, Rajesh Sardesi, KT Rama Rao are a few examples. The best way to
+  start a speech is wishing and factoid that shocks.
+- Reconnaissance - [reckona sense] - Spying | Digital Loitering
+- reconciliation
+  - Reconcile - Nalinakam - Maintaining a good relations
+- Relativity
+  - Space & Time are flexible but not fixed | Faster you move, times slows down | Travelling
+  inside train - outside looks blurry where inside looks clear
 1. Remorse - Guilt [kutra-unarvu] + Sadness
 
-Letter - S
------------
+LETTER S
+--------
+- Subjective - Subjective is purely based on individual's opinions.
+- Scarecrow - Soollakattu bhomai.
+- Silk - Pattu - Silk shirt.
+- Succinct [suck-singed] - Said in few words | crisp | brief
+- Suspect - 50% confirm yet not proved
+- Dry
+  - 0% water present
+- Damp
+  - 5% water present
+- Wet
+  - 50% water present
+- Soak - Oora vekuradhu. | 100% water present
+- StandAlone - Being alone, no dependant on others.
+- Stammering / Stuttering - Thikkuradhu.
+- Scrutinizing - Examining, questioning like a CBI.
+- Skeptical - Suspicious or mystery.
+- Stalwarts - Big firms with reputation.
+- Sacred - Punidhamana - Divine.
+- Sympathy - Just feeling & no acknowledging.
+- Shunt - Deflect. Shunt current - Deflected current.
+- Summit - Highest peak in a mountain / Pinnacle / Apex of the mountain | Technical meet.
+- Paramount
+  - Adjective of Pinnacle | Pinnacle means peak of something
+- Salvation - Saving from evil. Salvation lies within - Redemption and hope are found through
+  one's own inner strength and perseverance.
+- Salivating - Saliva tempting.
+- Sage - Niyani.
+- Steep - Sengothu-aana - vertically - steep learning curve.
+- Saloon / Salon - Beer selling place vs. hair cutting place.
+- Syllabification - The process of dividing words into syllables to sound that word easily -
+  [en-joy].
+- Scalable - Increased & decreased in usage without affecting performance.
+- Superlative - Highest quality.
+- Surreal - Unreal like a dream - [su real].
+- Stagnation - Growth stop phase.
+- Stipulated - Time agreed, required time.
+- Scum - Dirty or dirt - Azhukku.
+- Snarling - Urumuthal - Lion snarls.
+- Substantial - Large or kanisamma alavu.
+- Sprain - Sulukku.
+- Snoring - Korattai.
+- Sweat Shirts / Hoodie - Sweat shirts in American | Hoodie in British.
+- Sabotage - Destructive or naasa veelai.
+- Sabbatical
+  - Intentional Career Break
+- Stigma
+  - Bad Feelings generally people have | There is a still a lot of stigma attached to being
+  unemployment
+- Sultry - Hot & humid.
+- Surrogacy / Surrogate - Substitute mother giving delivery.
+- Scape Goat - Paaliaadu.
+- Somnolent / Somnolence - somnia - Sleepy or sloth mode - insomnia means a person who lacks
+  proper
+  sleep.
+- Surge - Sudden increase in number - Forward or Upwards - Surge in current bill.
+- Stoic / Stoicism - Suffering without complaining.
+- Stubborn - Pidivadham. | positive
+- Obstinate
+  - Strictly negative | Stubbornness
+- Suffocated - No air ventilation.
+- Speculation - Judging without proper evidence.
+- Specimen - Prototype or model.
+- Souvenir - Small memorable gift - [sou-ve-nir].
+- Sophisticated - Advanced tech accessible.
+- Sober - Teliva, not drunken.
+- Snippets - Fragments.
+- Savvy - Intelligent or knowledgeable.
+- Sickle & Hammers - Symbol of communist - showing the efforts of physical workers & farmers.
+- Wrench
+  - adjustable spanner
+- Shovel
+  - Man-vetti
+- Hammer
+  - mambatti |
+  Claw Hammer
+  - Nail Hitter & plugger combined
+- Scavengers - Pinam thinni - Hyenas or vultures.
+- Side Burn - Kirtha in face.
+- Spotless / Flawless / Impeccable - Very perfect.
+- Saline Water - Salt added water - sea water.
+- Solace - Comfort in distress situation.
+- Squint - Squinting is the action of looking at something with partially closed eyes. People
+  Squint their nakes eyes while seeing noon sun direct
+- Solemn [saw lem] - Serious Not Funny | Manager gave us a solemn instruction on Client's
+  Data Security
+- scaremongering - Deliberate Exaggerated False story to create fear
+- Stack Agnostic - Technically no specific Dependency
+- Slippery - Wet Floor
+- Shoplifting - Disguised as genuine Customer & stealing
+- Dine & Dash - Disguised as a genuine customer, run after eating without payingfSatirist
+- Sedation
+  - Medical Drugs used to calm or relax
+- Seizure
+  [she shore] - Vallippu
+- Sluggish
+  - Lazy
+- Slug
+  - snail [minus] shell
+- seismic waves
+  - Created during earthquakes | can't see in ground happens underground
+- Stalking
+  - Following someone intentionally
+- stare
+  - looking someone or something for a long time fixed position
 1. Shrugged - Raising & lowering your shoulders to say i don't know or i don't care without saying a word
 
-Letter - T
------------
+LETTER T
+--------
+- Transparent - Very open.
+- Timid - Very shy.
+- Trajectory - Path of something | project Trajectory is project path
+- Trials - Ways.
+- Tycoon - Business Tycoon - Very powerful & wealthy businessman.
+- Tonsuring Ceremony - Mottai adikum vizha.
+- Turncoat - Kariyavaaadhey or betrayer or backstabber or cheating the trusted one.
+- Traitor - Dhrogii | Betrayer
+- Tumble / Stumble - Fell down vs. Small slip without a fall.
+- Testify - Proving something.
+- Tedious - Hectic work.
+- Thesis - Research topic.
+- Triage - Checking area like state or country checkpoint or check post or Bug Triage.
+- Triumph - Succeed or reach success | Truth always Triumph
+- Traits - Characters or panpugal.
+- Trivial - Not important
+- Non-Trivial
+  - Significant or vital or
+  important or
+  predominantly.
+- Temple in face - Place in between your eye & its side ear
+- Thorns - Mullu | Fish Thorns is its bone
+- Toiletry - Checklist items used inside bathroom & toilet.
+- Tangible - Something which can be touched, seen in realtime | Objects
+- Intangible - Something which cannot be touched, seen in realtime | Intelligent
+- Toe Rings - Metti for women.
+- Taboo - Naughty or considered a no-no. Cannibalism is a taboo.
+- Pace - Speed.
+- Pitch - High & low end of your voice frequency.
+- Transcript - A written copy of spoken words, like in an interview or in a meeting.
+- Tragedy - Great Suffering Event
+- Tragic - he lost an arm in a tragic accident
+- The
+  - Thee umbrella | Thuh house | sound differs
+- Termites
+  - Karaiyaan | wood eaters
+- Ants
+  - An ant can lift more 10 to 50 times of its weight | Its like 100kgs human lifting a hyundai
+  creta or kia seltos
+- Tuxedo
+  - Formal Evening Suit[Sood] with james bond tie flower like shape
+- Flower garland
+  - poo-maalai
+- Hand Bouquet
+  - Poochendu
+- Thaali
+  - a sacred wedding rope with a pendant tied around a bride's neck during marriage ceremonies,
+  serving as a symbol of marital status and commitment.
+- Typical
+  - As usual or behaving like the way expected
+- Turbulence
+  - Chaotic Violent air movement during flight
+- Tyranny
+  - Cruel Oppressing ruler
+- Timeless - Never outdated - classic
+- Thalasophile - Ocean Sea Lovers
+- Tweak - Small Improvement
+- Torn - Ripped or kizhinda nilai
+- Torso - Human Body (-)[minus] {Arms + Legs + Head}
+- TLDR; - Too Long Didn't Read
+- Tedious - Hectic | Headache Task
+- Tenacious - Tenacity - Strong determination
+- twitching
+  - Twitching fingers were fingers moves automatically without your brain consent [approval]
 
-Letter - U
------------
+LETTER U
+--------
+- Utopia - An imaginary place of resources like a dream land.
+- Untamed - Wild and not controlled
+- Tamed
+  - Domesticated & controlled
+- Unveiling [Un wheeling] - Introduced something first time to the world.
+- Undisputed - Unchallenged
+- My favourites Fighters
+  - Mike Tyson, Scott Atkins, Van Damme, Michael Jay white, Ryan Reynolds, Hugh Jackmann
+- Unstoppable
+  - No one can stop him or her
+- Uncanny / InSane - Weird or strange or insane or crazy | Sane means intelligent or clever.
+- Myths
+  - Mythos Mythical - No true
+- Ubiquitous - [you bee queue tis] - Present everywhere like omnipresent.
+- Unicorn - Kuthra kumbhu.
+- Unaware
+  - not informed
+- Unlawful
+  - Illegal
+- Uncivilized
+  - Not cultured & lacking common sense
+- unarmed
+  - Without carrying a weapon
+- Urban
+  - City
+- Rural
+  - Village or country side
+- urge
+  - Strong uncontrollable desire
+- Unicorn
+  - Less than 1 Billion Dollar |
+  Decacorn
+  - Less than 10 Billion Dollar |
+  Hectacorn
+  - Less than 100 Billion Dollar
+- Unparalled
+  - Incomparible
+- unglamourous
+  - Not attractive or excited
+- upfront
+  - Frank & Honest | Advance payment | physical position
 
-Letter - V
------------
+LETTER V
+--------
+- Vintage - Traditional / Retro
+- Viable - Feasible / Possible
+- Venture - StartUps or Risky Attempt
+- Vandalized
+  - Deliberately Destroyed Something
+- Hacked to death
+  - Vetti padukolai
+- Carnage
+  - Padukolai
+- Gruesome Murder
+  - Horrific murder
+- Mob - Violent people in mass number
+- Verdict - Court order or final decision.
+- Virtue - [veh chew] - Aram or noble.
+- Vigorously - Seriously.
+- Victim - Prey or one who gets affected.
+- Void - Emptiness.
+- Vacuous - Lack of ideas or showing emptiness.
+- Veteran - [vet eh ren] - Experienced hand.
+- Versatile Adj - Versatility Noun - Able to Show many forms or characters.
+- Vague / Vivid - Vague is opposite to vivid | Vivid means very clearly.
+- Vigilante - A person who acts outside the legal system to punish others.
+- Valedictorian - Graduation ceremony or farewell ceremony for academics or student who gives
+  speeches on this farewell ceremony.
+- Verbomania
+  - Craze/Obsessed for words
+- Verbose
+  - Show more detailed information that just an output
+- Vision
+  - Long term why
+- VISA
+  - Visitors International Stay Admission
+- Embassy
+  - Only one & always located in the capital of a country | Example US embassy is located in new
+  delhi.
+- Consulate
+  - Like a substation to the embassy | chennai US consulate is located near Gemini Bridge
+- Mission
+  - Short Term why
+- Volatile
+  - Able to change its form quickly to gas
+- Flammable
+  - Easily catches fire
+- Vow [வ+வ+. ]
+  - Sabadham, Serious Promise
+- Wow - Shwoing extreme happiness or surprise
+- vacant
+  - Unoccupied
+- Vanity
+  - Bragging, not to others but to ourselves
+- Vicinity
+  - Surrounding or locality | There are various religious places vicinity to my house.
+- Vulnerable
+  - Prone to attack
+- Vertices
+  - are nodes |
+  Edges
+  - Line connects two vertices | Face - Flat plane
+- Voluntary
+  - On their own interest
+- Vibrant
+  - Very colorful
+- Circle
+  - has 0 vertices, 0 edges, 1 face
+- vasectomy
+  - Male sterilization Medically - Kudumbakattupaadu
 
-Letter - W
------------
+LETTER W
+--------
+- Wisdom - Neyanam. | Experience + Knowledge + Judgement
+- Wavering vs Unwavering - Flickering vs. Staying constant.
+- Wrath - Anger. Wrath of the titans.
+- Waning - Gradually becoming weaker or smaller.
+- Workation - Work + Vacation combined.
+- weavers - Nesavalargal
+- War Room
+  - Government/Company Decision making room in the time of an emergency
+- Worthy
+  - Still having value
+- Widespread
+  - Happened over a large area
+- Wise
+  - Clever
+- unwise
+  - Foolish
+- Witty
+  - Clever in using words + Amusing
+- Pandemic - Perunthotruu
+- Warts - Maru.
+- Scar - Thazumbhu or Vadu
+- War vs Fight - Between many players vs 1-1
+- Wreckage - [Reek-age] - A badly damaged object or the separated parts of a badly damaged
+  object.
+- Witness - Who was the proof to see either suspect or victim or both.
+- Whistleblower - Illegal activities happening inside the office which are not known to the
+  outside world. It is revealed by an honest person to clear the mess.
+- Whip - Saatai - savukku
+- Winking - Kannu adikuradhu - voluntary
+- Blinking - kan simatal - non-voluntary
+- Wicked - Someone who is so evil, morally bad.
+- worthwhile - worth the effort or cost
 
-Letter - X
------------
+LETTER X
+--------
+- Xenophobia - Hate towards foreign people. | Xenophobic
+- Xenomania - Love Toward foreign people | Xeonomanic
+- Xylometer - Wood density checking traditional water displacement method
+- Xerophyte - Cactus, Aloevera | Growing in extreme dry lands
+- Xenial - Friendly to strangers
+- X Factor
+  - Game Changer or Potential
 
-Letter - Y
------------
+LETTER Y
+--------
+- Yarn - Threads for knitting
+- Yield - Vilaichal (how much grown) Gross | Harvest - Aruvadai
+  (actual outcomes) Net
+- yellow flag - Cautious Warning 50% danger
+- Green flag - 100% yes & safe
+- Red Flag - 100% no & danger
+- YOLO - You Only Live Once
+- Yawning
+  - Kottuva
+- Yard
+  - Backyard / Home country
+- YardStick
+  - benchmark or Standard | Good developer YardStick is to stay calm during crisis
+- Yelling
+  - Angrily Shouting
 
-Letter - Z
------------
+LETTER Z
+--------
+- Zest Zestful - Excited & Enthusiastic
+- Zippy
+  - Fast & Energetic
+- Zeal - Vairagiyam - Stubborn on what we want
+- zucchini
+  [zuk keeny] - seemai sorakkkai
+- zillion zillionaire
+  - countless money - exaggerating millionaire & billionaire - Hyperbole
+- want vs need - want is extra while need is basic
+- saint
+  - punithar | Sage - Munivar
+- Zen Mindset - Thinking like a saint. Attain Zen mindset to stay away from palpitation
+  Padapadappu &
+  miseries.
+- Zenith / Nadir - Zenith is the strongest or most successful period of time | Nadir is
+  opposite to zenith.
+- Zoetrope - A pre-film animation device that produces the illusion of motion.
 
 ----------------------------------------------------------------------------------------------------------
 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
@@ -118,6 +1539,23 @@ How to be 2X your productivity
 - Eliminate Distractions. Avoid news, unnecessary music, social media, and multi tasking during focused work.
 - Stand Up and Explain. Present your work aloud as if reporting to your manager.
 
+ Homograph - Same spelling + different pronunciation/meaning (e.g., lead [to guide] vs. lead
+    [metal]).
+    Homonym - Same sound + same spelling, but different meanings (e.g., bear [animal] vs. bear
+    [to carry]).
+    Homophone - Same sound + different spelling and meaning (e.g., to / too / two).
+
+ Initialism - Abbreviation formed from initial letters where EACH LETTER IS PRONOUNCED
+    INDIVIDUALLY (e.g., AKA, FAQ, HTML, FBI, CEO).
+    Acronym - Abbreviation formed from initial letters that is PRONOUNCED AS A SINGLE WORD
+    (e.g., NASA [nah-sah], ISRO [is-roh], STEM, SaaS).
+    Abbreviation - Shortened form of a word or phrase, often written in shorthand but
+    pronounced as the full word (e.g., Mr. pronounced as Mister, Hr. pronounced as Hour, Dr. pronounced as
+    Doctor).
+
+Phrases - A collection of words used together that gives a literal (actual) meaning.
+    Idioms - A collection of words used together that gives a figurative or different meaning.
+
 Proverbs, Idioms & Phrases
 ---------------------------
 1. Never two without three - When something happens two times, it is likely to happen the third time. [good or bad]
@@ -131,6 +1569,144 @@ Proverbs, Idioms & Phrases
 9. Thoughts will either enhance or deteriorate you
 10. If you think, you will only get already stored information not a new fresh info - Ilayaraja
 11. Logic will get you from A to B, but imagination will take you everywhere - Einstein [Germen Born Theorithical Physicist]
+
+Put all eggs in one basket - Risking all efforts or resources on a single thing.
+
+Not going to fly - Something isn't going to work.
+
+No-brainer - A very easy decision that requires no second thoughts.
+
+It's all Greek to someone - Completely unintelligible or impossible for someone to understand (e.g., "If a mechanic talks about an engine problem, it was all Greek to me").
+
+Bring things up - To start discussing a topic.
+
+Called off - Cancelled or stopped.
+
+Give away - Giving something for free to others.
+
+Falls on - Happening on a specific day or date.
+
+Hand over - Surrendering or transferring something to someone.
+
+Cooked up - A fake, readymade story or lie.
+
+Sticking up - Following or sticking to a plan.
+
+In the blink of an eye - Very quick.
+
+Don't cry over spilled milk - No use in worrying about past mistakes or lost things.
+
+Heads up - An advance notification or warning.
+
+Snail paced - Very slow progress.
+
+Appearances are deceptive - Things are not always as good as they look (All that glitters is not gold).
+
+Upper hand - Having more control or power over a situation.
+
+Smooth sailing - Success achieved easily without difficulties.
+
+A piece of cake - An easy task.
+
+Lead a horse to water, but can't make it drink - You can offer someone an opportunity, but you cannot force them to take it.
+
+Acid test - A crucial test that proves something's true worth or effectiveness.
+
+All roads lead to Rome - There are many different ways to achieve the same goal or result.
+
+Bad workers always blame their tools - Poor performers always find excuses for their failure.
+
+Beat about the bush - Discussing a matter without coming directly to the main point.
+
+Busman's holiday - Spending free time doing the same activity as one's regular job.
+
+Kick the bucket - An informal or humorous way of saying someone has died.
+
+Crocodile tears - An insincere expression of sadness or grief.
+
+All over the place - Disorganized, scattered everywhere, or in a confused state.
+
+Rule of thumb - A practical method or procedure based on experience and common sense rather than strict theory.
+
+As cool as a cucumber - Very calm, relaxed, and composed.
+
+Fifth wheel - An unwelcome, unnecessary, or extra person in a group situation.
+
+Open a Pandora's box - An action that unexpectedly triggers a chain of severe, complicated problems.
+
+Double Dutch - Language or speech that is unintelligible or meaningless.
+
+Go Dutch - Each person in a group pays for their own meal or expense, rather than splitting equally or one person paying.
+
+Virgin territory - A topic, area, or situation that has never been explored or experienced.
+
+At stake - At risk of being lost or damaged.
+
+Back to square one - Going back to the beginning after a failure or dead end.
+
+Last resort - A final course of action taken when all other options have failed.
+
+Million-dollar question - A question that is crucial, difficult, or impossible to answer.
+
+By the book - Doing things strictly according to the rules and regulations.
+
+Déjà vu - The strange feeling that one has already experienced the present situation before.
+
+Dead weight - A heavy burden that slows down progress.
+
+Golden handshake - A large, lucrative sum of money given to an executive or senior employee upon departure or retirement.
+
+Set a thief to catch a thief - Employing someone who has inside knowledge or similar habits to outsmart a wrongdoer.
+
+Still waters run deep - A quiet or reserved person may possess great depth of character, knowledge, or hidden complexity.
+
+Around the clock - Something done continuously day and night without stopping.
+
+In the same boat - Facing the exact same difficulties or challenges together.
+
+Put the cart before the horse - Doing things in the wrong or reverse order.
+
+Pink slip - An official notice of employment termination (being fired).
+
+Lose-lose situation - A situation in which all choices result in a negative outcome.
+
+Win-win situation - A situation in which all parties benefit.
+
+On the same page - Thinking alike, agreeing, or sharing a common understanding.
+
+Learn the ropes - Learning the basic procedures and skills required to do a job.
+
+Hands are tied - Unable to act or make a decision due to rules or constraints.
+
+In the driver's seat - Being in control of a situation or organization.
+
+Groundbreaking - Featuring completely innovative ideas or methods never before used.
+
+Gray area - An ambiguous or ill-defined situation that requires interpretation.
+
+Get down to business - Start working with focus and seriousness.
+
+Worse things happen at sea - A phrase used to comfort someone by reminding them that things could be much worse.
+
+Blue blood - A person of noble or royal ancestry.
+
+Elbow grease - Strenuous physical effort or hard work.
+
+Yes-man - A person who always agrees with superiors to gain favor.
+
+Elephant in the room - An obvious, major problem that everyone knows about but avoids discussing.
+
+Feather in your cap - An achievement or milestone to be proud of.
+
+Let the cat out of the bag - Carelessly or accidentally revealing a secret.
+
+Cat on the wall (Sitting on the fence) - Remaining neutral or delaying a decision between two options.
+
+Dark Horse - Someone whose secret talents or abilities shock others when revealed, leading to an unexpected victory.
+
+Lost for words - Speechless due to extreme surprise or emotion.
+
+On the house - Provided by the establishment (like a restaurant) free of charge.
 
 Freelancing Tips
 ----------------
@@ -157,6 +1733,13 @@ Game Theory
 https://www.youtube.com/watch?v=MX93U4KzA28
 
 
+When you are not getting enough clients - what to do?
+-------------------------------------------------------
+1. Attention - how they find you?
+2. Relevance - Whether you are talking about their problem?
+3. Credibility - Accolades or client testimonials
+4. Differentiation - USP highlight
+5. Followups - Message or mail them on regular interval
 
 ----------------------------------------------------------------------------------------------------------
 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
