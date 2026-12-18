@@ -115,3 +115,64 @@ while true; do
     done
 done
 
+File System in Linux
+
+
+Linux Boot Steps
+
+Files & Directory Permissions
+
+Users & Groups
+
+
+Process & Process Management
+
+
+Bash Zsh Sh
+
+Pipes Redirection
+
+Linux Commands
+
+history - show all past commands entered in the terminal
+history -c => clear all history in current session
+history -d command-number => delete the specific command
+history -d 1823-1850 => we can give range to delete
+history -w => save the latest command history to .bash_history to ~/ folder 
+
+Grep sed alok
+
+Environment Variables
+
+Startup applications
+
+SSH- Secure Shell
+
+git & Git workflow
+
+TCP IP Fundamentals
+
+Curl
+
+
+Wget 
+
+
+ss ip dig 
+
+
+Logs Journal ctl
+
+Verbose
+
+Systemd systemctl
+
+http https
+
+process PIP Process trees
+
+pkill
+
+update upgrade autoremove full-upgrade
+
+apt snap apt-get flatpak ppa

@@ -33,9 +33,6 @@ Silent "B" Rule - In words ending with "mb", the "b" is usually silent: Plumber 
 Climb [clime], Dumb [dum], Comb [coam].
 Left vs. Forgot - Use "left" when the specific location is mentioned ("I left my phone in
 my room"). Use "forgot" when the location is unknown ("I forgot where I kept my phone").
-Lineage Query - Asking someone about their birth order among siblings. Formal phrasing:
-"What is your position in the line of succession as a lineal descendant?" Informal/Funny: "What's your
-sibling status?"
 
 7. Conjunction
    - Definition: Connects words, phrases, or clauses within a sentence.
@@ -47,7 +44,7 @@ sibling status?"
 
 9. Interjection
    - Definition: Expresses sudden emotion or exclamation.
-   - Examples: Wow!, Ouch!, Hey!
+   - Examples: Wow!, Ouch!, Hey!, Oh!
 
 Figure Of Speech
 ----------------
@@ -75,6 +72,17 @@ Figure Of Speech
    - Tamil Equivalent: கிண்டல் / கேலி (Kindal / Keli)
    - Definition: A sharp, mocking, or humorous form of verbal irony used to tease, criticize, or convey contempt.
    - Example: When someone drops a stack of plates and you say, "Nice job, smooth moves!"
+
+Lineage Query - Asking someone about their birth order among siblings. 
+Formal phrasing: "What is your position in the line of succession as a lineal descendant?" 
+Informal/Funny: "What's your sibling status?"
+
+SWOT - Strength Weakness Opportunity Threats
+--------------------------------------------
+Strength - Money handling, Communication, Critical thinking, Novelty Learning
+Weakness - Devotional, Food, Lust, Career Gap, Procrastination
+Opportunity - Community, Parents-contact, Cybersecurity, Leadership, Abroad
+Threats - Irascible, Cynic, Wrath mode always
 
 ----------------------------------------------------------------------------------------------------------
 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
@@ -835,9 +843,7 @@ LETTER N
   painting.
 - Numb - Not able to feel or move physically. My fingers were numb with cold.
 - Notable - Outstanding
-- Nitpicking
-  - Finding mistakes on useless things
-Nudge -  pushing gentle push with your elbow or gentle reminder to do something without forcing
+- Nudge -  pushing gentle push with your elbow or gentle reminder to do something without forcing
 
 LETTER O
 --------
@@ -1554,7 +1560,8 @@ How to be 2X your productivity
     Doctor).
 
 Phrases - A collection of words used together that gives a literal (actual) meaning.
-    Idioms - A collection of words used together that gives a figurative or different meaning.
+Idioms - A collection of words used together that gives a figurative or different meaning.
+Proverbs - Wisdom Advice in short words
 
 Proverbs, Idioms & Phrases
 ---------------------------
@@ -1569,6 +1576,15 @@ Proverbs, Idioms & Phrases
 9. Thoughts will either enhance or deteriorate you
 10. If you think, you will only get already stored information not a new fresh info - Ilayaraja
 11. Logic will get you from A to B, but imagination will take you everywhere - Einstein [Germen Born Theorithical Physicist]
+
+Control - words, temper, Gossips-Rumours sharing & curiosity
+Never show - Beg, weak, desperate & bossy attitude to anyone
+First you are a professional then an employee
+Daily socialize with people avoid Distractions - pressure is a priviledge
+Type, Write, Learn, Articulate something relevant & important daily - mandate
+Dress well, irrespective of the occassion - never outshine the hero/heroine of the day
+Slow is smooth & smooth is fast
+if you need music in the beach, you are missing the point
 
 Put all eggs in one basket - Risking all efforts or resources on a single thing.
 
@@ -1599,6 +1615,8 @@ Don't cry over spilled milk - No use in worrying about past mistakes or lost thi
 Heads up - An advance notification or warning.
 
 Snail paced - Very slow progress.
+
+Faint-Hearted - Coward, not strong enough to fight
 
 Appearances are deceptive - Things are not always as good as they look (All that glitters is not gold).
 
@@ -1642,6 +1660,8 @@ Virgin territory - A topic, area, or situation that has never been explored or e
 
 At stake - At risk of being lost or damaged.
 
+stone-hearted - cruel-rich & no mercy
+
 Back to square one - Going back to the beginning after a failure or dead end.
 
 Last resort - A final course of action taken when all other options have failed.
@@ -1665,6 +1685,8 @@ Around the clock - Something done continuously day and night without stopping.
 In the same boat - Facing the exact same difficulties or challenges together.
 
 Put the cart before the horse - Doing things in the wrong or reverse order.
+
+A good dancer should know when to leave the stage
 
 Pink slip - An official notice of employment termination (being fired).
 
@@ -1704,9 +1726,17 @@ Cat on the wall (Sitting on the fence) - Remaining neutral or delaying a decisio
 
 Dark Horse - Someone whose secret talents or abilities shock others when revealed, leading to an unexpected victory.
 
+Horse trading - Kudhirai Paeram - most happens during politics after elections for support seeking - unethical way of buying MLAs MPs
 Lost for words - Speechless due to extreme surprise or emotion.
 
+Nitpicking - Finding mistakes on useless things intentionally
+Slugfest - brutual high intense competition
 On the house - Provided by the establishment (like a restaurant) free of charge.
+
+You cannot photoshoot personality
+Mirror can't talk, luckily for you they cant even laugh either
+I believed in evolution, until i met you
+
 
 Freelancing Tips
 ----------------
@@ -1714,6 +1744,19 @@ If you are willing to pay that doesn't mean i willing to accept.
 Apple seed -> Sowing -> watering -> sunlight -> Apple grows | an orange seed never gets you an apple
 If you want high ticket clients, you should be a high ticket client
 Everything reproduces after its own kind
+
+Naraine Sale & Delivery Approach
+---------------------------------
+Step 1 -> Approach & connect -> What they want & when we can meet
+Step 2 -> Educate & give insights -> teach them jargon & flow 
+step 3 -> Hidden Pain points in the market & Your USP -> mostly you know project will be signed or just a meet
+step 4 -> My personal Milestone & non-challaant way of selling
+step 5 -> Negotiate & Close -> if the client ask time -> max 2 weeks, if they responded its good to go -> 0 to 99% is no & only the 100th pecentage is yes 
+step 6 -> Mail share with proper agreed terms -> crisp & Succinct
+step 7 -> do the job & get instant approval from clients 
+step 8 -> Payment received - invoice mail - project closure mail with terms agreed - delete code from our local - ask them change all credentials 
+step 9 -> formal message in whatsapp & exit in any relevant groups
+step 10 -> monthly once ping them formally ask them any changes needed to be done
 
 4 types of clients
 -------------------
@@ -1741,6 +1784,51 @@ When you are not getting enough clients - what to do?
 4. Differentiation - USP highlight
 5. Followups - Message or mail them on regular interval
 
+
+Julian Treasure
+---------------
+- Renowned Public speaker
+- 15mins daily voice exercise - before presentation
+- stand up -> Rise your arms -> Deep breathe & exhale all hot air out of your lungs -> Arms down
+- BOB for lip warm ups 
+- Brr Lip Engine 
+- Tongue Chapagne - LaLaLa
+- Tongue Engine - Truuu
+- WEU High Medium Low
+- Clean the inner teeth using your tongue - speak clearly
+
+
+Josh Haufman 
+-------------
+- Professional orator 
+- Guitar play guy, who learned it in focused 20hrs 
+- Problem = It would take 10k hours to build a skill - which is equivalent to 5 years full time job
+- Inhibitor = We dont have that time to invest
+- Shortcut solution which is effective - Focused only 20hrs to learn something useful - eventually you will Succeed
+- Feeling stupid is the primary hurdles to learn anything after certain age
+
+Corporate Laws
+--------------
+- Gilbert Law - No one tells you what to do in office - they only expect output & rules to follow - you get paid for how quick & efficient output you give
+- Wilson Law - Intelligent + Information in all possibilities gives you a money flow
+- Murphy Law - More you fear to happen, will likely to happen - always think positive if you expect a positive results
+- Kidlin Law - Writing a problem clearly solves it by 50% & rest it to take action
+- Falkland Law - If you don't want to make a decision, then don't make a decision | Inaction = Peace
+- Miller Law - Online Sale - max 5 products in their viewport to choose quickly
+- Lower the choice & faster the decision - it can yes or no but not a dilemma mode
+- Red Car Theory - Once you notice opportunity & growing mindset - you will find more - our brain comfort with patterns
+- Prisioner's Dilemma - if two prisioners stay silent 2 years each - if one confess he gets 1 year & other get 8 years - if both confess both gets 5 years each | Co-operation & Trusting always better than backstabbing 
+- Rubber Duckling - Talk to a dog or any non-living thing to discuss the problem - easy to debug & parallely revise the information you possess
+- Dead Horse Theory - if the plan didn't work - know the reason - log it for future reference - proceed with next plan
+- SWATHI - Strategy is What & Why - Tactics is How
+- Pickle Jar Theory - Bigger Items & critical items first | Small / trivial things later
+- 333 Rule - 
+- Be a selective blind, deaf & dumb safe you from many miseries inside office
+- More blinking related with less focused & less confidence
+- No Feedback is worst feedback - when you are a manager or leader - but in professioal tone & with proof
+- Old Enemy & new friend cant harm you but a old friend & a new enemy can
+- 
+ 
 ----------------------------------------------------------------------------------------------------------
 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 ----------------------------------------------------------------------------------------------------------

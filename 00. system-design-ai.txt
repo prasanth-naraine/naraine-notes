@@ -50,3 +50,18 @@ AI course in 120mins
 
 Breach AI
 https://www.youtube.com/watch?v=7xACUZcyYtU
+
+
+Ai cant read words - It can only take piece of word called as Tokens | 1 Token - 4 words 
+Set of instructions given before I start giving prompts - basic instructions called system instructions
+AI - Artificial Intelligence
+Language Model - Predict the next word 
+LLM - Enthiran Robot - Trained on massive internet data 
+Prompt - command given descriptive
+MCP -  USB docking station or hub - Tools to AI connection - Model context Protocol
+Context Window - How many tokens can be processed
+AI hallucination - Confidently wrong in giving answers
+Fine Tuning - Training new company on company process | memorizing
+RAG - Retrieval Augumented Generation - No memorizing - Keep the rule book & answer it 
+Agentic AI - Amazon Rufus - more than AI they actually do things
+AI + Hands = Agentic AI

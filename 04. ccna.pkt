@@ -63,3 +63,31 @@ How to change Ip address in windows & Linux
 How to see which company Device 
 --------------------------------
 https://macvendors.com/
+
+Hathway/ISP login
+-----------------
+192.168.1.1 -> private ip address -> first time connect with LAN cable 
+SSID - Service Set ID - 4G band & 5G band - 4G for long range & comparatively slow - 5G for short range & fast
+Hide or disable unused SSID 
+
+-------------------------------------------------
+FTP
+----
+File Transfer Protocol
+Client - server | file Transfer standard rules 
+It runs on OSI 7th layer - application layer - CRUD operations 
+port 20 - Data connection - transfer data
+port 21 - Control Connection - userid & password
+
+FTP is not secure 
+SFTP = ssh FTP = Tunnel = Port 22
+FTPS = FTP Secure = TLS/SSL Encryption
+
+FTP + Hostinger 
+---------------
+hpanel -> domain -> Files -> FTP accounts
+
+hostname -> ip.address v4
+port -> 21
+username & password
+Changing account username password - will not affect FTP account credentials

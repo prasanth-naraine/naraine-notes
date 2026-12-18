@@ -1,0 +1,75 @@
+{
+    "api": "Application Programming Interface - application talks to each others",
+    "example": "when i schedule an event in calendar, i get an email notification",
+    "3 core concepts to be known": "System Design, DBMS, API handling",
+    "The-Flow": "DB data stored <-> Backend Logic <-> API bridges <-> FE <-> User Action",
+    "api rule 1": "Double Quotes mandate",
+    "api rule 2": "String must be double-quoted",
+    "api rule 3": "Arrays must be inside square [] brackets",
+    "api rule 4": "Object must be use curly {} brackets",
+    "comments in json file": "not valid & supported",
+    "why?": "strictly for pure date interchange",
+    "types of api": "REST, GraphQL, gRPC, Webhooks-WebSockets, SOAP, MQTT",
+    "REST": "Representational State Transfer - web - http json - 65% used in market",
+    "GraphQL": "Query Language with filters of asking what exact data i need rather than asking everything like REST - solving over & under fetching",
+    "gRPC": "google Remote Procedure Call - ",
+    "SOAP": "Simple Object Access Protocol - Legacy Systems, Banking - More secure than REST",
+    "Websocket": "Bidirectional - live chats",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "something": ""
+    // API in one video
+    // https://www.youtube.com/watch?v=XvFmUE-36Kc&pp=ygUQYXBpIGFsbCBjb25jZXB0cw%3D%3D
+    // byte byte go
+    // https://www.youtube.com/watch?v=hltLrjabkiY
+    // senior api
+    // https://www.youtube.com/watch?v=-40xErgJIBg
+    // FCC 1.5hrs Devtools
+    // https://www.youtube.com/watch?v=gTVpBbFWry8
+    // CDP (Chrome DevTools Protocol) explained in under 100 seconds
+    // https://www.youtube.com/watch?v=7MZNLciNgpI
+    // 14 dev tools
+    // https://www.youtube.com/watch?v=pw14NzfYPa8
+    // FCC postman 2hrs
+    // https://www.youtube.com/watch?v=VywxIQ2ZXw4
+    // web security
+    // https://www.youtube.com/watch?v=-GfSbk_VqSk
+    // all browsers - 30mins
+    // https://www.youtube.com/watch?v=thAB5EkEdW4
+    // API in 30mins - FastAPI
+    // https://www.youtube.com/watch?v=Z8zEtb7hHAY
+}
+
+// comment is allowed in json file 
+
+browsers
+--------
+Netscape Navigator - First browser 
+Yahoo Search Engine 
+
+
+Tor Browser - Changes your IP address every seconds
+Arc Browser - Vertical browsing tabs
+
+Duck Duck go Browser
+--------------------
+Privacy First
+
+Opera Browser
+--------------
+Built-In VPN
+
+Firefox - Introduced Mozilla - Independent & open-source
+Webkit - safari - apple ecosystem - 2003 introduced - secure Privacy 
+Chrome in iphone is safari engine with chrome logo
+Tor Onion sites - used for anonymous browsing - dar web is accessed & slow
+Libre wolf - Firefox v2
+Brave - no Ads - 2016 released - Js creator Brendan Eich - Fast compare to chrome
+
+1995 internet Explorer - Renamed to Edge - Microsoft

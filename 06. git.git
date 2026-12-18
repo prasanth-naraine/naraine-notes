@@ -23,6 +23,38 @@ git fetch
 git pull
 
 
+.gitignore files
+------------------
+.env file -> save all passwords & ports values
+node_modules -> heavy node bundles dependencies to run the project like react-router mongo-querying
+add only common data shared between teams
+
+What if we have any personal information inside the working project. You have to keep it & at the same time not to share it with anyone in the team. 
+Instead adding the file name inside .gitignore file , add it inside .git/info/exclude File -> This helps the data not to go out of your laptop
+
+git init never creates .gitignore file, you have to create it manually
+touch .gitignore | never inside .git folder 
+root path
+-- .git
+-- .gitignore
+
+Senior Git user
+----------------
+Morning 9am pull main branch daily before staring your daily
+Evening 7pm push everything to the feature branch created & once everything merged with main - delete the feature branch
+
+Feature Branches Name - features/ticket-number/short-description
+Feature Branches Life - max 4/5 days
+
+
+Branch -  Created From - Created when - Maintained By - Delete when 
+Main [master old name] - - git init - CTO or Senior Most - Never or Closing the company
+feature-ticket-description - From Brain Branch - New user story by Developer - Feature Developer - Immediately after merging with main branch PR
+BugFix/ticket - main branch - Bug Cleaning - Developer or QA - Immediately after merging with main branch PR
+HotFix-ticket - Prod main - After finding PO bug in production - Senior Dev or Team Lead - Delete after immediate Fix - Re-pairing an airplane while it in sky - risky & no other option
+v2-refactor - main - rewrites code to optimize or transpile to new language - mostly team lead - Once become primary version, never 
+
+
 
 Most used commands
 -------------------
