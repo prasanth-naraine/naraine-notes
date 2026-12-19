@@ -1822,13 +1822,54 @@ Corporate Laws
 - Dead Horse Theory - if the plan didn't work - know the reason - log it for future reference - proceed with next plan
 - SWATHI - Strategy is What & Why - Tactics is How
 - Pickle Jar Theory - Bigger Items & critical items first | Small / trivial things later
-- 333 Rule - 
+- 333 Rule - Anxious means brain in Hyper alert mode -> Decision making becomes offline & Flight or Fight Hormone activated 
+Eye closed -> Listen to sound around you -> open eyes -> Observe 3 different items -> try to touch items near you -> describe it's color material thickness
+This makes your focus-decision making hormone online & Adrenaline [Flight or Fight Hormone] offline
 - Be a selective blind, deaf & dumb safe you from many miseries inside office
 - More blinking related with less focused & less confidence
 - No Feedback is worst feedback - when you are a manager or leader - but in professioal tone & with proof
 - Old Enemy & new friend cant harm you but a old friend & a new enemy can
-- 
+- Optimistic Invent Aeroplane, Pessimist invent parachute & the realistic invent Ticket Fare 
  
 ----------------------------------------------------------------------------------------------------------
 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 ----------------------------------------------------------------------------------------------------------
+
+Resume Etiquettes
+-------------------
+1. Avoid Using Photo
+2. The resume should not exceed 1 page
+3. Education max 2 lines 
+4. Add project links, Github Code links
+5. Impacts over Done | provide metrics and actions over tasks
+6. Quality over Quantity [1 bank project is worth than 100 small website projects]
+7. ATS score should be more than 95 - Application Tracking System
+8. Change Resume with respect to JD - most people do is a standard Practice
+9. Apply in direct company website > Linkedin > Indeed + Glassdoor
+
+https://www.thefostersoft.com/careers/
+● https://jobs.ashbyhq.com/CUBE
+● https://kpmg.com/in/en/careers.html
+● https://careers.airbnb.com/
+● https://careers.blackrock.com/location/india-jobs/
+● https://careers.zohocorp.com/jobs/careers
+● https://careers.cisco.com/global/en
+● https://group.bnpparibas/en/careers/all-job-offers
+● https://careers.mastercard.com/us/en
+
+● https://www.visa.co.in/en_in/jobs/
+● https://www.jobs-ups.com/imea/en/it
+● https://careers.dazn.com/en/postings/b2ba77ee-87f1-4203-a38c-a82
+52cf5abe0
+● https://www.concentrix.com/en-gb/
+How to get or search jobs in Linkedin
+● Y-Combinator Funded startups
+● Boolean Search - (“junior developer” OR “associate developer)
+AND (“react” OR “node”) NOT (“senior” OR “lead”)
+● Frontend developer hiring bangalore onsite
+● Linkedin profile headline & pinned project in github
+
+
+
+
+https://github.com/crpdev?tab=overview&from=2016-12-01&to=2016-12-31

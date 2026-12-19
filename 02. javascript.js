@@ -62,3 +62,7 @@ document.getElementById('button2').addEventListener('click', vibrate2);
 
 
 // js 365 days - all dots empty & color filled - yellow, red, blue -> hover -> important image & content
+
+
+// MERN E-Commerce
+// https://www.udemy.com/course-dashboard-redirect/?course_id=5478186

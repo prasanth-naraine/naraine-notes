@@ -3,6 +3,9 @@ Cpp is a F1 race car & python is a normal Car
 
 Py is the language of AI
 
+# Py Django LMS
+# https://www.udemy.com/share/10bmjb3@bI05NyAHcyLU8iQocY_WxZTRiEqirs_DZO78voliBn2hYnjDOO2JMPS6I1-wpfReYw==/
+
 Monty Python 
 
 # data engineering 

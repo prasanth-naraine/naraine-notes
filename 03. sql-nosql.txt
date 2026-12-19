@@ -21,3 +21,6 @@ DCL - Data Control Language - GRANT REVOKE - Access rights
 TCL - Transmission Control Language - COMMMIT ROLLBACK - DB transaction handling
 DQL - Data Query Language - SELECT - For listing specific date like filtering
 
+
+
+https://www.hostycare.com/?gad_source=2&gad_campaignid=23799854135&gclid=Cj0KCQiAionZBhDdARIsAF_NKo3ASnkJ3B5asigJTwCWjS1wNzJUqlGO80oIjcm-e4dJr-XbeSC0tNsaAqodEALw_wcB#plan

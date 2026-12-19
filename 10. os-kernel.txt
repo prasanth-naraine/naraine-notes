@@ -115,6 +115,24 @@ while true; do
     done
 done
 
+
+
+pwd - present working directory
+cd - change directory 
+cd /path - to go there | cd in any folder to move back to home folder
+
+ls - list all files & folder
+ls -a - list all visible & hidden files & folder
+ls -l - list all visible files & folder in a long format all information like permission, owners, updated date & time, hard-soft links
+
+unzip a file - unzip something.zip
+unzip all files ending .zip - unzip '*.zip' 
+unzip all files ending .zip with overrides copies - unzip -o '*.zip'
+
+
+
+https://mirror.freedif.org/
+
 File System in Linux
 
 
